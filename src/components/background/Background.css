@@ -1,0 +1,20 @@
+.background {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    background-color: #16203a;
+    background-image: url("/one-piece-poster-grand-format-final-fight.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    filter: grayscale(0.3);
+}
+
+/* Voile sombre pour garder le texte lisible */
+.background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(10, 10, 30, 0.35), rgba(10, 10, 30, 0.55));
+}

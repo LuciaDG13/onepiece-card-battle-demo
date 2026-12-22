@@ -1,0 +1,57 @@
+.game {
+  --card-h: clamp(86px, 25vh, 150px);
+  --card-w: calc(var(--card-h) * 0.76);
+
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: 30fr 40fr 30fr;
+  overflow: hidden;
+}
+
+.game-msg,
+.game-defense {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 15;
+  width: min(230px, 34vw);
+  text-align: center;
+}
+
+.game-msg {
+  box-sizing: border-box;
+  padding: 6px 10px;
+  background: rgba(0, 0, 0, 0.78);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.3;
+  pointer-events: none;
+}
+.game-msg p { margin: 0; }
+.game-msg .game-msg-count { margin-top: 4px; color: #bbb; font-size: 11px; }
+
+.game-defense { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.game-defense p {
+  margin: 0;
+  padding: 5px 10px;
+  background: rgba(0, 0, 0, 0.78);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.3;
+}
+.game-defense button {
+  padding: 7px 14px;
+  background: #c62828;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}

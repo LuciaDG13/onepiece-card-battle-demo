@@ -1,0 +1,13 @@
+.deck {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 22px;
+  padding: 3px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 2px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.12);
+}

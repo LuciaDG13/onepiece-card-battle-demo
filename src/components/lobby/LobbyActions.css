@@ -1,0 +1,36 @@
+.lobby-button,
+.join-button {
+  background: #fff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.join-button { margin-left: 0; }
+.lobby-button:hover, .join-button:hover { background: #ffe9a8; }
+
+.lobby-button-leave { background: rgb(150, 50, 50); color: #fff; }
+.lobby-button-leave:hover { background: rgb(176, 62, 62); }
+
+.deconnexion-boutton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #fff;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.lobby-row { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.lobby-button:disabled { opacity: 0.5; cursor: not-allowed; }
+.deck-count { margin: 0; font-size: 13px; font-weight: bold; color: #fff; }
+
+.demo-intro { margin: 0; font-size: 14px; line-height: 1.5; max-width: 52ch; }
+.demo-note { margin: 0; font-size: 12px; opacity: 0.75; max-width: 60ch; }
